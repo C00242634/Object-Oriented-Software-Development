@@ -1,11 +1,22 @@
+// Student Name :		Kyle Wilson
+// Student Id Number :	C00242634
+// Date :				26/11/2026
+// Purpose :			Store the type and ID of a library item.
+
 public class LibraryItem
 {
-	private String type;
-	private String ID;
+	private final String type;
+	private final String ID;
 
-	public LibraryItem(String itemType, String itemID)
+	public LibraryItem(String type, String ID)
 	{
-		type = itemType;
-		ID = itemID;
+		this.type = type;
+		this.ID = ID;
+	}
+
+	@Override
+	public String toString()
+	{
+		return type + " " + ID;
 	}
 }
